@@ -1,0 +1,61 @@
+
+body, html, #root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.App {
+  width: 100%; 
+  min-height: 100vh; 
+  background: linear-gradient(135deg, #7a3d7c 0%, #764ba2 100%);
+  display: flex;
+  flex-direction: column;
+}
+
+
+
+.navbar-brand {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.container {
+  background: white;
+  border-radius: 15px;
+  padding: 30px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  margin-bottom: 30px;
+  
+  max-width: 1200px; 
+}
+
+.card {
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  border: none;
+  border-radius: 8px;
+}
+
+.card-header {
+  background: linear-gradient(135deg, #5bb9f0 0%, #5bb9f0 100%);
+  color: white;
+  font-weight: bold;
+  border-radius: 8px 8px 0 0 !important;
+}
+
+.btn {
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.badge {
+  padding: 6px 12px;
+  font-size: 0.85rem;
+  border-radius: 4px;
+}
